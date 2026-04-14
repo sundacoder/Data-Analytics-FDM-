@@ -1,0 +1,251 @@
+Year,City,Sector,Revenue_B
+2015,Kuching,Agriculture,9.99
+2015,Kuching,Manufacturing,23.82
+2015,Kuching,Tourism,18.57
+2015,Kuching,Banking,15.37
+2015,Kuching,Construction,4.74
+2015,Sibu,Agriculture,4.74
+2015,Sibu,Manufacturing,2.39
+2015,Sibu,Tourism,21.79
+2015,Sibu,Banking,15.43
+2015,Sibu,Construction,17.99
+2015,Miri,Agriculture,1.49
+2015,Miri,Manufacturing,24.28
+2015,Miri,Tourism,20.98
+2015,Miri,Banking,6.1
+2015,Miri,Construction,5.36
+2015,Bintulu,Agriculture,5.4
+2015,Bintulu,Manufacturing,8.3
+2015,Bintulu,Tourism,13.59
+2015,Bintulu,Banking,11.37
+2015,Bintulu,Construction,7.99
+2015,Sri Aman,Agriculture,15.68
+2015,Sri Aman,Manufacturing,4.35
+2015,Sri Aman,Tourism,8.01
+2015,Sri Aman,Banking,9.79
+2015,Sri Aman,Construction,11.95
+2016,Kuching,Agriculture,20.64
+2016,Kuching,Manufacturing,6.59
+2016,Kuching,Tourism,14.14
+2016,Kuching,Banking,16.02
+2016,Kuching,Construction,2.91
+2016,Sibu,Agriculture,16.38
+2016,Sibu,Manufacturing,5.89
+2016,Sibu,Tourism,3.36
+2016,Sibu,Banking,24.57
+2016,Sibu,Construction,24.98
+2016,Miri,Agriculture,21.2
+2016,Miri,Manufacturing,9.11
+2016,Miri,Tourism,4.14
+2016,Miri,Banking,18.22
+2016,Miri,Construction,12.36
+2016,Bintulu,Agriculture,4.73
+2016,Bintulu,Manufacturing,13.68
+2016,Bintulu,Tourism,2.63
+2016,Bintulu,Banking,23.62
+2016,Bintulu,Construction,8.01
+2016,Sri Aman,Agriculture,17.7
+2016,Sri Aman,Manufacturing,9.28
+2016,Sri Aman,Tourism,14.28
+2016,Sri Aman,Banking,14.92
+2016,Sri Aman,Construction,6.24
+2017,Kuching,Agriculture,25.87
+2017,Kuching,Manufacturing,21.2
+2017,Kuching,Tourism,25.15
+2017,Kuching,Banking,24.08
+2017,Kuching,Construction,16.95
+2017,Sibu,Agriculture,24.72
+2017,Sibu,Manufacturing,4.72
+2017,Sibu,Tourism,7.3
+2017,Sibu,Banking,3.69
+2017,Sibu,Construction,10.41
+2017,Miri,Agriculture,11.93
+2017,Miri,Manufacturing,9.11
+2017,Miri,Tourism,22.49
+2017,Miri,Banking,11.16
+2017,Miri,Construction,9.34
+2017,Bintulu,Agriculture,15.62
+2017,Bintulu,Manufacturing,5.98
+2017,Bintulu,Tourism,21.85
+2017,Bintulu,Banking,4.39
+2017,Bintulu,Construction,26.29
+2017,Sri Aman,Agriculture,21.13
+2017,Sri Aman,Manufacturing,7.37
+2017,Sri Aman,Tourism,2.73
+2017,Sri Aman,Banking,22.17
+2017,Sri Aman,Construction,19.56
+2018,Kuching,Agriculture,20.9
+2018,Kuching,Manufacturing,21.91
+2018,Kuching,Tourism,5.18
+2018,Kuching,Banking,12.0
+2018,Kuching,Construction,6.18
+2018,Sibu,Agriculture,24.11
+2018,Sibu,Manufacturing,18.36
+2018,Sibu,Tourism,11.34
+2018,Sibu,Banking,4.93
+2018,Sibu,Construction,10.86
+2018,Miri,Agriculture,11.2
+2018,Miri,Manufacturing,20.91
+2018,Miri,Tourism,18.7
+2018,Miri,Banking,24.69
+2018,Miri,Construction,14.73
+2018,Bintulu,Agriculture,6.27
+2018,Bintulu,Manufacturing,20.52
+2018,Bintulu,Tourism,21.66
+2018,Bintulu,Banking,16.87
+2018,Bintulu,Construction,21.9
+2018,Sri Aman,Agriculture,15.25
+2018,Sri Aman,Manufacturing,15.95
+2018,Sri Aman,Tourism,13.66
+2018,Sri Aman,Banking,4.01
+2018,Sri Aman,Construction,5.99
+2019,Kuching,Agriculture,4.95
+2019,Kuching,Manufacturing,19.47
+2019,Kuching,Tourism,11.74
+2019,Kuching,Banking,16.41
+2019,Kuching,Construction,25.98
+2019,Sibu,Agriculture,10.18
+2019,Sibu,Manufacturing,14.05
+2019,Sibu,Tourism,22.33
+2019,Sibu,Banking,9.69
+2019,Sibu,Construction,6.05
+2019,Miri,Agriculture,11.15
+2019,Miri,Manufacturing,8.07
+2019,Miri,Tourism,26.51
+2019,Miri,Banking,23.59
+2019,Miri,Construction,19.4
+2019,Bintulu,Agriculture,25.12
+2019,Bintulu,Manufacturing,23.49
+2019,Bintulu,Tourism,8.68
+2019,Bintulu,Banking,25.62
+2019,Bintulu,Construction,17.14
+2019,Sri Aman,Agriculture,23.58
+2019,Sri Aman,Manufacturing,25.71
+2019,Sri Aman,Tourism,11.83
+2019,Sri Aman,Banking,6.84
+2019,Sri Aman,Construction,9.67
+2020,Kuching,Agriculture,15.25
+2020,Kuching,Manufacturing,24.63
+2020,Kuching,Tourism,25.66
+2020,Kuching,Banking,5.17
+2020,Kuching,Construction,17.26
+2020,Sibu,Agriculture,15.02
+2020,Sibu,Manufacturing,10.33
+2020,Sibu,Tourism,7.88
+2020,Sibu,Banking,13.1
+2020,Sibu,Construction,27.63
+2020,Miri,Agriculture,12.76
+2020,Miri,Manufacturing,17.45
+2020,Miri,Tourism,21.87
+2020,Miri,Banking,13.73
+2020,Miri,Construction,28.32
+2020,Bintulu,Agriculture,28.1
+2020,Bintulu,Manufacturing,11.04
+2020,Bintulu,Tourism,16.93
+2020,Bintulu,Banking,12.22
+2020,Bintulu,Construction,11.84
+2020,Sri Aman,Agriculture,5.89
+2020,Sri Aman,Manufacturing,19.63
+2020,Sri Aman,Tourism,17.06
+2020,Sri Aman,Banking,6.24
+2020,Sri Aman,Construction,11.69
+2021,Kuching,Agriculture,27.6
+2021,Kuching,Manufacturing,11.55
+2021,Kuching,Tourism,9.28
+2021,Kuching,Banking,17.55
+2021,Kuching,Construction,29.46
+2021,Sibu,Agriculture,11.61
+2021,Sibu,Manufacturing,21.93
+2021,Sibu,Tourism,24.08
+2021,Sibu,Banking,11.5
+2021,Sibu,Construction,23.28
+2021,Miri,Agriculture,14.63
+2021,Miri,Manufacturing,20.98
+2021,Miri,Tourism,21.0
+2021,Miri,Banking,18.66
+2021,Miri,Construction,7.97
+2021,Bintulu,Agriculture,25.85
+2021,Bintulu,Manufacturing,13.5
+2021,Bintulu,Tourism,10.28
+2021,Bintulu,Banking,6.78
+2021,Bintulu,Construction,19.98
+2021,Sri Aman,Agriculture,22.06
+2021,Sri Aman,Manufacturing,6.2
+2021,Sri Aman,Tourism,18.09
+2021,Sri Aman,Banking,11.24
+2021,Sri Aman,Construction,21.28
+2022,Kuching,Agriculture,10.78
+2022,Kuching,Manufacturing,23.18
+2022,Kuching,Tourism,15.88
+2022,Kuching,Banking,29.08
+2022,Kuching,Construction,9.9
+2022,Sibu,Agriculture,14.79
+2022,Sibu,Manufacturing,9.32
+2022,Sibu,Tourism,28.79
+2022,Sibu,Banking,27.66
+2022,Sibu,Construction,12.79
+2022,Miri,Agriculture,22.44
+2022,Miri,Manufacturing,26.21
+2022,Miri,Tourism,19.92
+2022,Miri,Banking,19.31
+2022,Miri,Construction,12.4
+2022,Bintulu,Agriculture,8.83
+2022,Bintulu,Manufacturing,28.13
+2022,Bintulu,Tourism,28.21
+2022,Bintulu,Banking,21.79
+2022,Bintulu,Construction,14.74
+2022,Sri Aman,Agriculture,14.98
+2022,Sri Aman,Manufacturing,24.02
+2022,Sri Aman,Tourism,28.13
+2022,Sri Aman,Banking,27.89
+2022,Sri Aman,Construction,25.32
+2023,Kuching,Agriculture,22.81
+2023,Kuching,Manufacturing,9.42
+2023,Kuching,Tourism,11.28
+2023,Kuching,Banking,28.97
+2023,Kuching,Construction,21.95
+2023,Sibu,Agriculture,7.62
+2023,Sibu,Manufacturing,9.84
+2023,Sibu,Tourism,23.32
+2023,Sibu,Banking,7.52
+2023,Sibu,Construction,11.26
+2023,Miri,Agriculture,20.57
+2023,Miri,Manufacturing,24.01
+2023,Miri,Tourism,23.05
+2023,Miri,Banking,12.78
+2023,Miri,Construction,24.49
+2023,Bintulu,Agriculture,13.09
+2023,Bintulu,Manufacturing,15.21
+2023,Bintulu,Tourism,25.32
+2023,Bintulu,Banking,22.99
+2023,Bintulu,Construction,27.78
+2023,Sri Aman,Agriculture,23.18
+2023,Sri Aman,Manufacturing,21.04
+2023,Sri Aman,Tourism,9.65
+2023,Sri Aman,Banking,16.23
+2023,Sri Aman,Construction,13.76
+2024,Kuching,Agriculture,14.06
+2024,Kuching,Manufacturing,31.55
+2024,Kuching,Tourism,17.63
+2024,Kuching,Banking,29.61
+2024,Kuching,Construction,23.35
+2024,Sibu,Agriculture,27.28
+2024,Sibu,Manufacturing,20.26
+2024,Sibu,Tourism,22.05
+2024,Sibu,Banking,20.02
+2024,Sibu,Construction,12.89
+2024,Miri,Agriculture,25.54
+2024,Miri,Manufacturing,14.94
+2024,Miri,Tourism,8.78
+2024,Miri,Banking,23.69
+2024,Miri,Construction,12.45
+2024,Bintulu,Agriculture,30.77
+2024,Bintulu,Manufacturing,31.09
+2024,Bintulu,Tourism,30.16
+2024,Bintulu,Banking,17.08
+2024,Bintulu,Construction,8.57
+2024,Sri Aman,Agriculture,30.48
+2024,Sri Aman,Manufacturing,18.48
+2024,Sri Aman,Tourism,31.4
+2024,Sri Aman,Banking,31.33
+2024,Sri Aman,Construction,28.67
